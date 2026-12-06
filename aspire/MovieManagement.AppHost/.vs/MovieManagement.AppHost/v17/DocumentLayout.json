@@ -19,12 +19,12 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "MovieManagement.AppHost",
+              "Title": "MovieManagement.AppHost.csproj",
               "DocumentMoniker": "D:\\my projects\\MovieManagement_CleanArchitecture\\aspire\\MovieManagement.AppHost\\MovieManagement.AppHost.csproj",
               "RelativeDocumentMoniker": "MovieManagement.AppHost.csproj",
               "ToolTip": "D:\\my projects\\MovieManagement_CleanArchitecture\\aspire\\MovieManagement.AppHost\\MovieManagement.AppHost.csproj",
               "RelativeToolTip": "MovieManagement.AppHost.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA0AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
               "WhenOpened": "2026-10-12T17:52:51.527Z",
               "EditorCaption": ""

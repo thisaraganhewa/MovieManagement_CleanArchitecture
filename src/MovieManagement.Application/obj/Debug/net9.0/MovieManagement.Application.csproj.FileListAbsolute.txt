@@ -1,0 +1,16 @@
+D:\my projects\MovieManagement_CleanArchitecture\src\MovieManagement.Application\bin\Debug\net9.0\MovieManagement.Application.deps.json
+D:\my projects\MovieManagement_CleanArchitecture\src\MovieManagement.Application\bin\Debug\net9.0\MovieManagement.Application.dll
+D:\my projects\MovieManagement_CleanArchitecture\src\MovieManagement.Application\bin\Debug\net9.0\MovieManagement.Application.pdb
+D:\my projects\MovieManagement_CleanArchitecture\src\MovieManagement.Application\bin\Debug\net9.0\MovieManagement.Domain.dll
+D:\my projects\MovieManagement_CleanArchitecture\src\MovieManagement.Application\bin\Debug\net9.0\MovieManagement.Domain.pdb
+D:\my projects\MovieManagement_CleanArchitecture\src\MovieManagement.Application\obj\Debug\net9.0\MovieManagement.Application.csproj.AssemblyReference.cache
+D:\my projects\MovieManagement_CleanArchitecture\src\MovieManagement.Application\obj\Debug\net9.0\MovieManagement.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\my projects\MovieManagement_CleanArchitecture\src\MovieManagement.Application\obj\Debug\net9.0\MovieManagement.Application.AssemblyInfoInputs.cache
+D:\my projects\MovieManagement_CleanArchitecture\src\MovieManagement.Application\obj\Debug\net9.0\MovieManagement.Application.AssemblyInfo.cs
+D:\my projects\MovieManagement_CleanArchitecture\src\MovieManagement.Application\obj\Debug\net9.0\MovieManagement.Application.csproj.CoreCompileInputs.cache
+D:\my projects\MovieManagement_CleanArchitecture\src\MovieManagement.Application\obj\Debug\net9.0\MovieManagement.Application.sourcelink.json
+D:\my projects\MovieManagement_CleanArchitecture\src\MovieManagement.Application\obj\Debug\net9.0\MovieMan.574E9C1D.Up2Date
+D:\my projects\MovieManagement_CleanArchitecture\src\MovieManagement.Application\obj\Debug\net9.0\MovieManagement.Application.dll
+D:\my projects\MovieManagement_CleanArchitecture\src\MovieManagement.Application\obj\Debug\net9.0\refint\MovieManagement.Application.dll
+D:\my projects\MovieManagement_CleanArchitecture\src\MovieManagement.Application\obj\Debug\net9.0\MovieManagement.Application.pdb
+D:\my projects\MovieManagement_CleanArchitecture\src\MovieManagement.Application\obj\Debug\net9.0\ref\MovieManagement.Application.dll

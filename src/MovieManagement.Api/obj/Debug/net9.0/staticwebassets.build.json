@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "VaZ7egslIcQ+pB0hBsxqN0EaCGFOhgd8Z5nyabhyjuU=",
+  "Source": "MovieManagement.Api",
+  "BasePath": "_content/MovieManagement.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

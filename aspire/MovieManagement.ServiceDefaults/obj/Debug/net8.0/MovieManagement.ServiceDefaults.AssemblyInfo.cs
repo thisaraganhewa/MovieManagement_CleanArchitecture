@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MovieManagement.ServiceDefaults")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0c6301584b0ccbca028b02586dbfb30f664c790a")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+59bb3aceb8878eabb20c18276c00870a44253bb8")]
 [assembly: System.Reflection.AssemblyProductAttribute("MovieManagement.ServiceDefaults")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MovieManagement.ServiceDefaults")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

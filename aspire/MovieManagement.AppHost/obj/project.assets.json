@@ -1,7 +1,7 @@
 {
   "version": 3,
   "targets": {
-    "net8.0": {
+    "net9.0": {
       "Aspire.Dashboard.Sdk.win-x64/8.2.2": {
         "type": "package",
         "build": {
@@ -166,10 +166,10 @@
           "Grpc.Tools": "2.66.0"
         },
         "compile": {
-          "lib/net8.0/_._": {}
+          "lib/net9.0/_._": {}
         },
         "runtime": {
-          "lib/net8.0/_._": {}
+          "lib/net9.0/_._": {}
         }
       },
       "Grpc.AspNetCore.Server/2.66.0": {
@@ -178,12 +178,12 @@
           "Grpc.Net.Common": "2.66.0"
         },
         "compile": {
-          "lib/net8.0/Grpc.AspNetCore.Server.dll": {
+          "lib/net9.0/Grpc.AspNetCore.Server.dll": {
             "related": ".pdb;.xml"
           }
         },
         "runtime": {
-          "lib/net8.0/Grpc.AspNetCore.Server.dll": {
+          "lib/net9.0/Grpc.AspNetCore.Server.dll": {
             "related": ".pdb;.xml"
           }
         },
@@ -198,12 +198,12 @@
           "Grpc.Net.ClientFactory": "2.66.0"
         },
         "compile": {
-          "lib/net8.0/Grpc.AspNetCore.Server.ClientFactory.dll": {
+          "lib/net9.0/Grpc.AspNetCore.Server.ClientFactory.dll": {
             "related": ".pdb;.xml"
           }
         },
         "runtime": {
-          "lib/net8.0/Grpc.AspNetCore.Server.ClientFactory.dll": {
+          "lib/net9.0/Grpc.AspNetCore.Server.ClientFactory.dll": {
             "related": ".pdb;.xml"
           }
         },
@@ -2708,7 +2708,7 @@
     }
   },
   "projectFileDependencyGroups": {
-    "net8.0": [
+    "net9.0": [
       "Aspire.Dashboard.Sdk.win-x64 >= 8.2.2",
       "Aspire.Hosting.AppHost >= 8.2.2",
       "Aspire.Hosting.Orchestration.win-x64 >= 8.2.2"
@@ -2727,6 +2727,8 @@
       "packagesPath": "C:\\Users\\thisarad\\.nuget\\packages\\",
       "outputPath": "D:\\my projects\\MovieManagement_CleanArchitecture\\aspire\\MovieManagement.AppHost\\obj\\",
       "projectStyle": "PackageReference",
+      "centralPackageVersionsManagementEnabled": true,
+      "CentralPackageTransitivePinningEnabled": true,
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
       ],
@@ -2736,15 +2738,15 @@
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
       "originalTargetFrameworks": [
-        "net8.0"
+        "net9.0"
       ],
       "sources": {
         "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
         "https://api.nuget.org/v3/index.json": {}
       },
       "frameworks": {
-        "net8.0": {
-          "targetAlias": "net8.0",
+        "net9.0": {
+          "targetAlias": "net9.0",
           "projectReferences": {}
         }
       },
@@ -2761,8 +2763,8 @@
       "SdkAnalysisLevel": "9.0.200"
     },
     "frameworks": {
-      "net8.0": {
-        "targetAlias": "net8.0",
+      "net9.0": {
+        "targetAlias": "net9.0",
         "dependencies": {
           "Aspire.Dashboard.Sdk.win-x64": {
             "target": "Package",
@@ -2771,13 +2773,29 @@
           },
           "Aspire.Hosting.AppHost": {
             "target": "Package",
-            "version": "[8.2.2, )"
+            "version": "[8.2.2, )",
+            "versionCentrallyManaged": true
           },
           "Aspire.Hosting.Orchestration.win-x64": {
             "target": "Package",
             "version": "[8.2.2, )",
             "autoReferenced": true
           }
+        },
+        "centralPackageVersions": {
+          "Aspire.Hosting.AppHost": "8.2.2",
+          "Microsoft.AspNetCore.OpenApi": "9.0.0",
+          "Microsoft.EntityFrameworkCore": "9.0.0",
+          "Microsoft.EntityFrameworkCore.Design": "9.0.0",
+          "Microsoft.Extensions.Http.Resilience": "8.10.0",
+          "Microsoft.Extensions.ServiceDiscovery": "8.2.2",
+          "Npgsql.EntityFrameworkCore.PostgreSQL": "9.0.0",
+          "OpenTelemetry.Exporter.OpenTelemetryProtocol": "1.9.0",
+          "OpenTelemetry.Extensions.Hosting": "1.9.0",
+          "OpenTelemetry.Instrumentation.AspNetCore": "1.9.0",
+          "OpenTelemetry.Instrumentation.Http": "1.9.0",
+          "OpenTelemetry.Instrumentation.Runtime": "1.9.0",
+          "Scalar.AspNetCore": "2.14.14"
         },
         "imports": [
           "net461",
@@ -2798,5 +2816,27 @@
         "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.200/PortableRuntimeIdentifierGraph.json"
       }
     }
-  }
+  },
+  "logs": [
+    {
+      "code": "NU1904",
+      "level": "Warning",
+      "warningLevel": 1,
+      "message": "Package 'Aspire.Dashboard.Sdk.win-x64' 8.2.2 has a known critical severity vulnerability, https://github.com/advisories/GHSA-4g86-54fm-h9h8",
+      "libraryId": "Aspire.Dashboard.Sdk.win-x64",
+      "targetGraphs": [
+        "net9.0"
+      ]
+    },
+    {
+      "code": "NU1903",
+      "level": "Warning",
+      "warningLevel": 1,
+      "message": "Package 'Aspire.Hosting.AppHost' 8.2.2 has a known high severity vulnerability, https://github.com/advisories/GHSA-f7vh-h5g3-7jrh",
+      "libraryId": "Aspire.Hosting.AppHost",
+      "targetGraphs": [
+        "net9.0"
+      ]
+    }
+  ]
 }

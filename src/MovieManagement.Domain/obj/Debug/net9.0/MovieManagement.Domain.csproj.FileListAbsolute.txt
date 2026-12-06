@@ -1,0 +1,12 @@
+D:\my projects\MovieManagement_CleanArchitecture\src\MovieManagement.Domain\bin\Debug\net9.0\MovieManagement.Domain.deps.json
+D:\my projects\MovieManagement_CleanArchitecture\src\MovieManagement.Domain\bin\Debug\net9.0\MovieManagement.Domain.dll
+D:\my projects\MovieManagement_CleanArchitecture\src\MovieManagement.Domain\bin\Debug\net9.0\MovieManagement.Domain.pdb
+D:\my projects\MovieManagement_CleanArchitecture\src\MovieManagement.Domain\obj\Debug\net9.0\MovieManagement.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\my projects\MovieManagement_CleanArchitecture\src\MovieManagement.Domain\obj\Debug\net9.0\MovieManagement.Domain.AssemblyInfoInputs.cache
+D:\my projects\MovieManagement_CleanArchitecture\src\MovieManagement.Domain\obj\Debug\net9.0\MovieManagement.Domain.AssemblyInfo.cs
+D:\my projects\MovieManagement_CleanArchitecture\src\MovieManagement.Domain\obj\Debug\net9.0\MovieManagement.Domain.csproj.CoreCompileInputs.cache
+D:\my projects\MovieManagement_CleanArchitecture\src\MovieManagement.Domain\obj\Debug\net9.0\MovieManagement.Domain.sourcelink.json
+D:\my projects\MovieManagement_CleanArchitecture\src\MovieManagement.Domain\obj\Debug\net9.0\MovieManagement.Domain.dll
+D:\my projects\MovieManagement_CleanArchitecture\src\MovieManagement.Domain\obj\Debug\net9.0\refint\MovieManagement.Domain.dll
+D:\my projects\MovieManagement_CleanArchitecture\src\MovieManagement.Domain\obj\Debug\net9.0\MovieManagement.Domain.pdb
+D:\my projects\MovieManagement_CleanArchitecture\src\MovieManagement.Domain\obj\Debug\net9.0\ref\MovieManagement.Domain.dll
